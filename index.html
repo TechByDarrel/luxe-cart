@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="LuxeCart is a premium e-commerce landing page for curated fashion, tech, and lifestyle products."
+    />
+    <title>LuxeCart | Premium Shopping Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <!-- Header / Navigation -->
+    <header class="site-header" id="site-header">
+      <nav class="navbar container" aria-label="Primary navigation">
+        <a class="logo" href="#home" aria-label="LuxeCart home">
+          <span class="logo-mark">L</span>
+          LuxeCart
+        </a>
+
+        <div class="nav-menu" id="nav-menu">
+          <ul class="nav-list">
+            <li><a class="nav-link active" href="#home">Home</a></li>
+            <li><a class="nav-link" href="#brands">Brands</a></li>
+            <li><a class="nav-link" href="#categories">Categories</a></li>
+            <li><a class="nav-link" href="#products">Products</a></li>
+            <li><a class="nav-link" href="#sale">Sale</a></li>
+          </ul>
+        </div>
+
+        <div class="nav-actions">
+          <button class="icon-btn" type="button" aria-label="Search products">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          </button>
+          <button class="icon-btn cart-btn" type="button" aria-label="Shopping cart">
+            <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+            <span class="cart-count" id="cart-count">0</span>
+          </button>
+          <button
+            class="hamburger"
+            id="hamburger"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-controls="nav-menu"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero section" id="home">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <p class="eyebrow">New season essentials</p>
+            <h1>Luxury shopping, curated for modern living.</h1>
+            <p class="hero-copy">
+              Discover premium fashion, smart tech, and refined lifestyle pieces from brands
+              that make everyday moments feel exceptional.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#products">Shop Now</a>
+              <a class="btn btn-secondary" href="#categories">Explore Collection</a>
+            </div>
+            <div class="hero-stats" aria-label="Store highlights">
+              <span><strong>48K+</strong> members</span>
+              <span><strong>4.9</strong> avg rating</span>
+              <span><strong>24h</strong> dispatch</span>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <img
+              src="https://placehold.co/720x760/111827/FFFFFF?text=LuxeCart+Collection"
+              alt="Premium LuxeCart product collection"
+            />
+            <div class="floating-note">
+              <i class="fa-solid fa-gem" aria-hidden="true"></i>
+              Premium picks refreshed weekly
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trusted Brands -->
+      <section class="brands section-sm" id="brands" aria-labelledby="brands-title">
+        <div class="container">
+          <p class="section-kicker" id="brands-title">Trusted by shoppers who choose quality</p>
+          <div class="brand-strip reveal">
+            <span>Apple</span>
+            <span>Nike</span>
+            <span>Prada</span>
+            <span>Dyson</span>
+            <span>Bang &amp; Olufsen</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Product Categories -->
+      <section class="categories section" id="categories">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Shop by style</p>
+            <h2>Curated categories</h2>
+            <p>Find polished essentials across fashion, tech, beauty, and home design.</p>
+          </div>
+
+          <div class="category-grid">
+            <article class="category-card reveal">
+              <img
+                src="https://picsum.photos/seed/luxefashion/520/380"
+                alt="Luxury fashion accessories"
+                loading="lazy"
+              />
+              <div>
+                <h3>Fashion</h3>
+                <p>Tailored layers, signature bags, and statement details.</p>
+              </div>
+            </article>
+            <article class="category-card reveal">
+              <img
+                src="https://picsum.photos/seed/luxetech/520/380"
+                alt="Premium technology products"
+                loading="lazy"
+              />
+              <div>
+                <h3>Tech</h3>
+                <p>Elegant devices designed for focused, connected living.</p>
+              </div>
+            </article>
+            <article class="category-card reveal">
+              <img
+                src="https://picsum.photos/seed/luxehome/520/380"
+                alt="Modern luxury home decor"
+                loading="lazy"
+              />
+              <div>
+                <h3>Home</h3>
+                <p>Quiet design objects that make rooms feel intentional.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Products -->
+      <section class="products section" id="products">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Featured edit</p>
+            <h2>Products worth reaching for</h2>
+            <p>Filter the collection and add favorites with a quick, satisfying tap.</p>
+          </div>
+
+          <div class="filter-tabs reveal" aria-label="Filter products">
+            <button class="filter-btn active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="fashion">Fashion</button>
+            <button class="filter-btn" type="button" data-filter="tech">Tech</button>
+            <button class="filter-btn" type="button" data-filter="home">Home</button>
+          </div>
+
+          <div class="product-grid">
+            <article class="product-card reveal" data-category="fashion">
+              <span class="badge">-20%</span>
+              <img
+                src="https://placehold.co/520x420/F8FAFC/111827?text=Silk+Bomber"
+                alt="Silk bomber jacket"
+                loading="lazy"
+              />
+              <div class="product-info">
+                <p class="product-category">Fashion</p>
+                <h3>Silk Bomber Jacket</h3>
+                <div class="rating" aria-label="Rated 4.8 out of 5">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star-half-stroke"></i>
+                  <span>4.8</span>
+                </div>
+                <div class="product-footer">
+                  <strong>$248</strong>
+                  <button class="add-cart" type="button">Add to Cart</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card reveal" data-category="tech">
+              <span class="badge">New</span>
+              <img
+                src="https://placehold.co/520x420/111827/FFFFFF?text=Studio+Headphones"
+                alt="Wireless studio headphones"
+                loading="lazy"
+              />
+              <div class="product-info">
+                <p class="product-category">Tech</p>
+                <h3>Studio Wireless Headphones</h3>
+                <div class="rating" aria-label="Rated 4.9 out of 5">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <span>4.9</span>
+                </div>
+                <div class="product-footer">
+                  <strong>$319</strong>
+                  <button class="add-cart" type="button">Add to Cart</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card reveal" data-category="home">
+              <span class="badge">-15%</span>
+              <img
+                src="https://placehold.co/520x420/FFFFFF/111827?text=Marble+Lamp"
+                alt="Minimal marble table lamp"
+                loading="lazy"
+              />
+              <div class="product-info">
+                <p class="product-category">Home</p>
+                <h3>Marble Halo Lamp</h3>
+                <div class="rating" aria-label="Rated 4.7 out of 5">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                  <span>4.7</span>
+                </div>
+                <div class="product-footer">
+                  <strong>$186</strong>
+                  <button class="add-cart" type="button">Add to Cart</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card reveal" data-category="fashion">
+              <span class="badge">Hot</span>
+              <img
+                src="https://placehold.co/520x420/FBBF24/111827?text=Leather+Tote"
+                alt="Structured leather tote bag"
+                loading="lazy"
+              />
+              <div class="product-info">
+                <p class="product-category">Fashion</p>
+                <h3>Structured Leather Tote</h3>
+                <div class="rating" aria-label="Rated 4.8 out of 5">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star-half-stroke"></i>
+                  <span>4.8</span>
+                </div>
+                <div class="product-footer">
+                  <strong>$292</strong>
+                  <button class="add-cart" type="button">Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Flash Sale -->
+      <section class="flash-sale section" id="sale">
+        <div class="container sale-grid reveal">
+          <div>
+            <p class="eyebrow">Flash sale</p>
+            <h2>Private sale ends soon</h2>
+            <p>
+              Save up to 35% on selected LuxeCart favorites before the collection refreshes.
+            </p>
+          </div>
+          <div class="countdown" aria-label="Sale countdown">
+            <div><strong id="days">00</strong><span>Days</span></div>
+            <div><strong id="hours">00</strong><span>Hours</span></div>
+            <div><strong id="minutes">00</strong><span>Min</span></div>
+            <div><strong id="seconds">00</strong><span>Sec</span></div>
+          </div>
+          <a class="btn btn-light" href="#products">Shop Sale</a>
+        </div>
+      </section>
+
+      <!-- Why Shop With Us -->
+      <section class="benefits section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Why LuxeCart</p>
+            <h2>Built for confident shopping</h2>
+          </div>
+          <div class="benefit-grid">
+            <article class="benefit-card reveal">
+              <i class="fa-solid fa-truck-fast" aria-hidden="true"></i>
+              <h3>Fast Delivery</h3>
+              <p>Priority fulfillment with tracking on every order.</p>
+            </article>
+            <article class="benefit-card reveal">
+              <i class="fa-solid fa-shield-heart" aria-hidden="true"></i>
+              <h3>Secure Checkout</h3>
+              <p>Encrypted payments and transparent order protection.</p>
+            </article>
+            <article class="benefit-card reveal">
+              <i class="fa-solid fa-rotate-left" aria-hidden="true"></i>
+              <h3>Easy Returns</h3>
+              <p>Simple exchanges and returns within 30 days.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="testimonials section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Customer love</p>
+            <h2>What shoppers are saying</h2>
+          </div>
+          <div class="testimonial-grid">
+            <article class="testimonial-card reveal">
+              <p>
+                "The curation feels premium without being intimidating. My order arrived beautifully packed."
+              </p>
+              <div>
+                <strong>Maya Chen</strong>
+                <span>Creative Director</span>
+              </div>
+            </article>
+            <article class="testimonial-card reveal">
+              <p>
+                "The product cards are easy to scan, and checkout felt polished from start to finish."
+              </p>
+              <div>
+                <strong>Jordan Miles</strong>
+                <span>Startup Founder</span>
+              </div>
+            </article>
+            <article class="testimonial-card reveal">
+              <p>
+                "LuxeCart has become my go-to when I want gifts that look thoughtful and modern."
+              </p>
+              <div>
+                <strong>Ari Patel</strong>
+                <span>Brand Strategist</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newsletter -->
+      <section class="newsletter section">
+        <div class="container newsletter-inner reveal">
+          <div>
+            <p class="eyebrow">Members first</p>
+            <h2>Get the private edit in your inbox.</h2>
+          </div>
+          <form class="newsletter-form" aria-label="Newsletter signup">
+            <label class="sr-only" for="email">Email address</label>
+            <input id="email" type="email" placeholder="Enter your email" required />
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="logo footer-logo" href="#home">
+            <span class="logo-mark">L</span>
+            LuxeCart
+          </a>
+          <p>Premium essentials, curated for people who care about every detail.</p>
+        </div>
+        <div>
+          <h3>Shop</h3>
+          <a href="#categories">Categories</a>
+          <a href="#products">Featured</a>
+          <a href="#sale">Flash Sale</a>
+        </div>
+        <div>
+          <h3>Support</h3>
+          <a href="#">Help Center</a>
+          <a href="#">Shipping</a>
+          <a href="#">Returns</a>
+        </div>
+        <div>
+          <h3>Social</h3>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 LuxeCart. All rights reserved.</p>
+    </footer>
+
+    <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
